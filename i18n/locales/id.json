@@ -23,7 +23,7 @@
   "sections": {
     "hero": { "label": "Intro" },
     "me": { "label": "Saya" },
-    "now": { "label": "Kini", "eyebrow": "Orbit saat ini" },
+    "now": { "label": "Terbaru", "eyebrow": "Orbit terkini" },
     "journey": { "label": "Perjalanan", "eyebrow": "Perjalanan sejauh ini" },
     "skills": { "label": "Keahlian", "eyebrow": "Peta bintang · keahlian" },
     "education": { "label": "Pendidikan", "eyebrow": "Landasan" },
@@ -51,7 +51,7 @@
     "starfallHint": "Klik segelnya ✦ buat permohonan"
   },
   "now": {
-    "currentPosition": "Posisi saat ini"
+    "currentPosition": "Posisi terbaru"
   },
   "skills": {
     "technologies": "Teknologi"

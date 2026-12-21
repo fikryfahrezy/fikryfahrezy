@@ -9,7 +9,7 @@ const { t } = useI18n();
       index="02"
       :kicker="t('sections.now.eyebrow')"
       :title="t('sections.now.label')"
-      glyph="現在"
+      glyph="最新"
     />
 
     <article v-reveal v-tilt="{ max: 2 }" class="now-card">
@@ -17,7 +17,7 @@ const { t } = useI18n();
       <div class="now-card-head">
         <div>
           <p class="panel-label">
-            <span class="now-pulse" aria-hidden="true" />
+            <!-- <span class="now-pulse" aria-hidden="true" /> -->
             {{ t("now.currentPosition") }}
           </p>
           <h3>{{ now?.company }}</h3>

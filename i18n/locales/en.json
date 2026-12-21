@@ -23,7 +23,7 @@
   "sections": {
     "hero": { "label": "Intro" },
     "me": { "label": "Me" },
-    "now": { "label": "Now", "eyebrow": "Current orbit" },
+    "now": { "label": "Latest", "eyebrow": "Recent orbit" },
     "journey": { "label": "Journey", "eyebrow": "The journey so far" },
     "skills": { "label": "Skills", "eyebrow": "Star chart · skills" },
     "education": { "label": "Education", "eyebrow": "Foundation" },
@@ -51,7 +51,7 @@
     "starfallHint": "Click the seal ✦ make a wish"
   },
   "now": {
-    "currentPosition": "Current position"
+    "currentPosition": "Latest position"
   },
   "skills": {
     "technologies": "Technologies"
