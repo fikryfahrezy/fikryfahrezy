@@ -1,19 +1,18 @@
 <script setup lang="ts">
-// Opening block for the showcase pages: a giant index, the title with a
-// kanji watermark, and an optional summary slot.
-defineProps<{ index: string; title: string; glyph: string }>();
+// Opening block for the showcase pages: the full-width title, an optional
+// summary slot below it, and a vertical kanji watermark on the right.
+defineProps<{ title: string; glyph: string }>();
 </script>
 
 <template>
   <section class="page-header">
-    <p class="page-header-index" aria-hidden="true">{{ index }}</p>
     <div class="page-header-title">
       <h1>{{ title }}<span class="hero-star" aria-hidden="true">✦</span></h1>
-      <span class="section-glyph" aria-hidden="true">{{ glyph }}</span>
     </div>
     <div v-if="$slots.default" class="page-header-summary">
       <slot />
     </div>
+    <span class="section-glyph" aria-hidden="true">{{ glyph }}</span>
   </section>
 </template>
 
@@ -21,28 +20,10 @@ defineProps<{ index: string; title: string; glyph: string }>();
 .page-header {
   position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) minmax(240px, 0.7fr);
-  gap: clamp(18px, 3vw, 48px);
-  align-items: end;
+  gap: 24px;
   margin-bottom: clamp(48px, 7vw, 96px);
   padding-bottom: 32px;
   border-bottom: 1px solid var(--line-strong);
-}
-
-.page-header-index {
-  color: transparent;
-  font-family: var(--display);
-  font-size: clamp(80px, 12vw, 180px);
-  font-weight: 800;
-  letter-spacing: -0.06em;
-  line-height: 0.78;
-  -webkit-text-stroke: 1px var(--line-strong);
-}
-
-.page-header-title {
-  position: relative;
-  display: grid;
-  gap: 16px;
 }
 
 .page-header-title h1 {
@@ -54,11 +35,14 @@ defineProps<{ index: string; title: string; glyph: string }>();
   animation: letter-rise 900ms var(--ease-out) backwards;
 }
 
-.page-header-title .section-glyph {
-  right: auto;
+/* Vertical here, unlike the home sections. Hangs down from the top, and is
+   small enough to clear the content below. */
+.page-header .section-glyph {
+  top: 0;
   bottom: auto;
-  top: -0.4em;
-  left: 30%;
+  font-size: clamp(72px, 9vw, 140px);
+  white-space: nowrap;
+  writing-mode: vertical-rl;
 }
 
 .page-header-summary {
@@ -76,25 +60,5 @@ defineProps<{ index: string; title: string; glyph: string }>();
 
 .page-header-summary :slotted(a:hover) {
   color: var(--accent);
-}
-
-@media (max-width: 1080px) {
-  .page-header {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
-
-  .page-header-summary {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (max-width: 800px) {
-  .page-header {
-    grid-template-columns: 1fr;
-  }
-
-  .page-header-index {
-    font-size: 72px;
-  }
 }
 </style>
