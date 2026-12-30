@@ -24,9 +24,10 @@ export interface MusicTopArtist {
 }
 
 export interface MusicStats {
-  scrobbles: number;
-  artists: number;
-  tracks: number;
+  listens: number;
+  // Null until ListenBrainz has calculated statistics for the user.
+  artists: number | null;
+  tracks: number | null;
 }
 
 export interface MusicResponse {

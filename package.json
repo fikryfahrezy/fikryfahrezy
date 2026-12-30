@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "nuxt build",
-    "dev": "nuxt dev",
+    "dev": "bun --bun nuxt dev",
     "format": "biome format --write ./",
     "generate": "nuxt generate",
     "lint": "biome lint --write ./",

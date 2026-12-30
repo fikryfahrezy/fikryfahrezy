@@ -54,8 +54,8 @@ const formatDate = (value: string) =>
 
 const stats = computed(() => [
   {
-    label: t("music.totalScrobbles"),
-    value: musicResponse.value.stats.scrobbles,
+    label: t("music.totalListens"),
+    value: musicResponse.value.stats.listens,
   },
   {
     label: t("music.uniqueArtists"),
@@ -171,7 +171,7 @@ useSeoMeta({
           :href="featuredTrack.url"
           target="_blank"
           rel="noreferrer"
-          :aria-label="`${featuredTrack.name} — Last.fm`"
+          :aria-label="`${featuredTrack.name} — ListenBrainz`"
         >
           <span class="music-now-record" aria-hidden="true">
             <span class="music-now-disc">
@@ -236,7 +236,7 @@ useSeoMeta({
           v-reveal="index * 80"
           v-tilt
         >
-          <strong>{{ formatNumber(stat.value) }}</strong>
+          <strong>{{ stat.value === null ? "—" : formatNumber(stat.value) }}</strong>
           <p>{{ stat.label }}</p>
         </article>
       </section>

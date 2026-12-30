@@ -17,9 +17,8 @@ export default defineNuxtConfig({
     // Create an API client at myanimelist.net/apiconfig to populate /anime.
     malClientId: "",
     malUsername: "",
-    // Register an application at last.fm/api/account/create to populate /music.
-    lastfmApiKey: "",
-    lastfmUsername: "",
+    // Set to a listenbrainz.org username to populate /music. No API key needed.
+    listenbrainzUsername: "",
   },
   hooks: {
     // Nuxt Content drops unrecognised frontmatter keys without complaining, so
