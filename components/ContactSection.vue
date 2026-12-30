@@ -6,7 +6,6 @@ const { t } = useI18n();
 <template>
   <section id="contact" class="contact-section section-wrap section-block">
     <SectionHeading
-      index="06"
       :title="t('contact.title')"
       glyph="交信"
     />

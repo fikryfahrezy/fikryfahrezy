@@ -81,7 +81,6 @@ useSeoMeta({
 <template>
   <div class="showcase-page section-wrap">
     <PageHeader
-      index="04"
       :title="`${t('music.titleLead')} ${t('music.titleTrail')}`"
       glyph="音楽"
     >
@@ -104,7 +103,6 @@ useSeoMeta({
       :aria-label="t('music.loading')"
       aria-live="polite"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">·· / ··</p>
       <div>
         <p class="meta-label">{{ t("music.loading") }}</p>
         <h2>{{ t("music.loadingTitle") }}</h2>
@@ -117,7 +115,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('music.errorLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">ERR / FM</p>
       <div>
         <p class="meta-label">{{ t("music.errorLabel") }}</p>
         <h2>{{ t("music.errorTitle") }}</h2>
@@ -131,7 +128,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('music.emptyLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">00 / 00</p>
       <div>
         <p class="meta-label">{{ t("music.emptyLabel") }}</p>
         <h2>{{ t("music.emptyTitle") }}</h2>
@@ -240,9 +236,6 @@ useSeoMeta({
           v-reveal="index * 80"
           v-tilt
         >
-          <p class="music-stat-index" aria-hidden="true">
-            {{ String(index + 1).padStart(2, "0") }}
-          </p>
           <strong>{{ formatNumber(stat.value) }}</strong>
           <p>{{ stat.label }}</p>
         </article>
@@ -306,7 +299,6 @@ useSeoMeta({
 
       <section v-if="recentTracks.length" class="music-section">
         <header v-reveal class="music-section-heading">
-          <p class="music-section-index" aria-hidden="true">01</p>
           <div>
             <p class="meta-label">{{ t("music.latestSignal") }}</p>
             <h2>{{ t("music.recentTracks") }}</h2>
@@ -319,9 +311,6 @@ useSeoMeta({
             v-for="(track, index) in recentTracks"
             :key="`${track.url}-${index}`"
           >
-            <span class="music-track-rank" aria-hidden="true">
-              {{ String(index + 1).padStart(2, "0") }}
-            </span>
             <a
               class="music-track-art"
               :href="track.url"
@@ -633,13 +622,6 @@ useSeoMeta({
   color: var(--on-comet);
 }
 
-.music-stat-index {
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 700;
-}
-
 .music-stats strong {
   font-family: var(--display);
   font-size: clamp(38px, 4.6vw, 68px);
@@ -722,13 +704,11 @@ useSeoMeta({
 .music-chart li:hover p,
 .music-chart li:hover > span,
 .music-recent-list li:hover p,
-.music-recent-list li:hover time,
-.music-recent-list li:hover .music-track-rank {
+.music-recent-list li:hover time {
   color: var(--panel-muted);
 }
 
-.music-chart li > span,
-.music-track-rank {
+.music-chart li > span {
   color: var(--accent);
   font-family: var(--mono);
   font-size: 12px;
@@ -772,19 +752,10 @@ useSeoMeta({
   margin-right: auto;
 }
 
-.music-section-index {
-  color: transparent;
-  font-family: var(--display);
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 0.8;
-  -webkit-text-stroke: 1px var(--line-strong);
-}
-
 .music-recent-list li {
   position: relative;
   display: grid;
-  grid-template-columns: 36px 56px minmax(0, 1.4fr) minmax(0, 1fr) auto;
+  grid-template-columns: 56px minmax(0, 1.4fr) minmax(0, 1fr) auto;
   gap: 16px;
   align-items: center;
   padding: 12px 10px;
@@ -816,7 +787,7 @@ useSeoMeta({
 
 @media (max-width: 1080px) {
   .music-recent-list li {
-    grid-template-columns: 32px 56px minmax(0, 1fr) auto;
+    grid-template-columns: 56px minmax(0, 1fr) auto;
   }
 
   .music-track-album {
@@ -839,7 +810,7 @@ useSeoMeta({
   }
 
   .music-recent-list li {
-    grid-template-columns: 28px 48px minmax(0, 1fr);
+    grid-template-columns: 48px minmax(0, 1fr);
   }
 
   .music-track-art {

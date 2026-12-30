@@ -14,7 +14,6 @@ const pastJourney = computed(() =>
 <template>
   <section id="journey" class="section-wrap section-block">
     <SectionHeading
-      index="03"
       :title="t('sections.journey.label')"
       glyph="軌跡"
     />
@@ -26,9 +25,6 @@ const pastJourney = computed(() =>
         v-reveal="i * 60"
         class="journey-row"
       >
-        <span class="journey-number" aria-hidden="true">
-          {{ (i + 1).toString().padStart(2, "0") }}
-        </span>
         <div class="journey-identity">
           <p class="meta-label">{{ stop.period }}</p>
           <h3>{{ stop.company }}</h3>
@@ -57,7 +53,7 @@ const pastJourney = computed(() =>
 .journey-row {
   position: relative;
   display: grid;
-  grid-template-columns: 80px minmax(0, 1.3fr) minmax(0, 1fr) 160px;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 160px;
   gap: 24px;
   align-items: center;
   padding: 28px 20px;
@@ -95,28 +91,9 @@ const pastJourney = computed(() =>
   color: var(--panel-muted);
 }
 
-.journey-row:hover .journey-number {
-  color: var(--comet);
-  -webkit-text-stroke-color: var(--comet);
-  transform: translateX(6px);
-}
-
 .journey-row:hover .tag-list li {
   border-color: var(--panel-line);
   color: var(--on-cobalt);
-}
-
-.journey-number {
-  color: transparent;
-  font-family: var(--display);
-  font-size: 56px;
-  font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 1;
-  -webkit-text-stroke: 1px var(--line-strong);
-  transition:
-    color 300ms ease,
-    transform 450ms var(--ease-spring);
 }
 
 .journey-identity {
@@ -155,11 +132,11 @@ const pastJourney = computed(() =>
 
 @media (max-width: 1080px) {
   .journey-row {
-    grid-template-columns: 64px minmax(0, 1fr) 140px;
+    grid-template-columns: minmax(0, 1fr) 140px;
   }
 
   .journey-row .tag-list {
-    grid-column: 2 / -1;
+    grid-column: 1 / -1;
     grid-row: 2;
   }
 }
@@ -169,10 +146,6 @@ const pastJourney = computed(() =>
     grid-template-columns: 1fr;
     gap: 14px;
     padding: 22px 12px;
-  }
-
-  .journey-number {
-    font-size: 40px;
   }
 
   .journey-row .tag-list {

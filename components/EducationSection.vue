@@ -6,7 +6,6 @@ const { t } = useI18n();
 <template>
   <section id="education" class="education-section section-wrap section-block">
     <SectionHeading
-      index="05"
       :title="t('sections.education.label')"
       glyph="基礎"
     />
@@ -21,7 +20,6 @@ const { t } = useI18n();
       >
         <div class="education-stub" aria-hidden="true">
           <span>EDU</span>
-          <strong>{{ (i + 1).toString().padStart(2, "0") }}</strong>
         </div>
         <div class="education-body">
           <p class="meta-label">{{ entry.period }}</p>
@@ -52,9 +50,6 @@ const { t } = useI18n();
 /* Ticket stub with a perforated edge. */
 .education-stub {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
   padding: 20px;
   background: var(--cobalt);
   color: var(--on-cobalt);
@@ -78,15 +73,6 @@ const { t } = useI18n();
     )
     0 0 / 10px 16px repeat-y;
   content: "";
-}
-
-.education-stub strong {
-  color: var(--comet);
-  font-family: var(--display);
-  font-size: 48px;
-  font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 1;
 }
 
 .education-body {

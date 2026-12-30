@@ -62,7 +62,6 @@ useSeoMeta({
 <template>
   <div class="showcase-page section-wrap">
     <PageHeader
-      index="02"
       :title="t('projects.title')"
       glyph="作品"
     />
@@ -89,10 +88,6 @@ useSeoMeta({
           class="featured-product-item"
         >
           <div class="featured-product-topline">
-            <p class="meta-label">
-              {{ String(productIndex + 1).padStart(2, "0") }} /
-              {{ String(featuredProducts.length).padStart(2, "0") }}
-            </p>
             <p>{{ product.status }}</p>
           </div>
 
@@ -168,7 +163,6 @@ useSeoMeta({
       :aria-label="t('projects.loading')"
       aria-live="polite"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">·· / ··</p>
       <div>
         <p class="meta-label">{{ t("projects.loading") }}</p>
         <h2>{{ t("projects.loadingTitle") }}</h2>
@@ -181,7 +175,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('projects.errorLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">ERR / GH</p>
       <div>
         <p class="meta-label">{{ t("projects.errorLabel") }}</p>
         <h2>{{ t("projects.errorTitle") }}</h2>
@@ -195,7 +188,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('projects.emptyLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">00 / 00</p>
       <div>
         <p class="meta-label">{{ t("projects.emptyLabel") }}</p>
         <h2>{{ t("projects.emptyTitle") }}</h2>
@@ -206,16 +198,12 @@ useSeoMeta({
 
     <div v-else class="project-groups">
       <section
-        v-for="(group, groupIndex) in projectGroups"
+        v-for="group in projectGroups"
         :key="group.key"
         class="project-group"
         :aria-labelledby="`project-group-${group.key}`"
       >
         <header v-reveal class="project-group-heading">
-          <p class="project-group-index" aria-hidden="true">
-            {{ String(groupIndex + 1).padStart(2, "0") }} /
-            {{ String(projectGroups.length).padStart(2, "0") }}
-          </p>
           <h2 :id="`project-group-${group.key}`">{{ group.label }}</h2>
           <p class="project-group-count">
             {{ t("projects.repositoryCount", group.projects.length) }}
@@ -340,13 +328,6 @@ useSeoMeta({
   margin-bottom: 28px;
 }
 
-.project-group-index {
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 700;
-}
-
 .project-group-heading h2 {
   margin-right: auto;
 }
@@ -369,7 +350,6 @@ useSeoMeta({
 .featured-product-topline {
   display: grid;
   justify-items: start;
-  gap: 10px;
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 700;
@@ -377,16 +357,7 @@ useSeoMeta({
   text-transform: uppercase;
 }
 
-.featured-product-topline .meta-label {
-  color: var(--muted);
-  transition: color 200ms ease;
-}
-
-.featured-product-item:hover .featured-product-topline .meta-label {
-  color: var(--accent);
-}
-
-.featured-product-topline > p:last-child {
+.featured-product-topline > p {
   padding: 3px 8px;
   background: var(--comet);
   color: var(--on-comet);

@@ -1,8 +1,6 @@
 <script setup lang="ts">
-// Shared heading: index, the title, and a large kanji that sits
-// behind it as a watermark.
+// Shared heading: the title and a large kanji watermark on the right.
 defineProps<{
-  index: string;
   title: string;
   glyph: string;
   as?: "h1" | "h2";
@@ -11,7 +9,6 @@ defineProps<{
 
 <template>
   <header v-reveal class="section-heading">
-    <p class="section-index" aria-hidden="true">{{ index }}</p>
     <component :is="as ?? 'h2'" class="section-title">{{ title }}</component>
     <span class="section-glyph" aria-hidden="true">{{ glyph }}</span>
   </header>
@@ -20,23 +17,9 @@ defineProps<{
 <style scoped>
 .section-heading {
   position: relative;
-  display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: clamp(16px, 3vw, 40px);
-  align-items: end;
   margin-bottom: clamp(36px, 5vw, 64px);
   padding-bottom: 24px;
   border-bottom: 1px solid var(--line-strong);
-}
-
-.section-index {
-  color: transparent;
-  font-family: var(--display);
-  font-size: clamp(64px, 9vw, 132px);
-  font-weight: 800;
-  letter-spacing: -0.06em;
-  line-height: 0.8;
-  -webkit-text-stroke: 1px var(--line-strong);
 }
 
 .section-title {
@@ -45,16 +28,5 @@ defineProps<{
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 0.9;
-}
-
-@media (max-width: 800px) {
-  .section-heading {
-    grid-template-columns: 1fr;
-    row-gap: 16px;
-  }
-
-  .section-index {
-    font-size: 56px;
-  }
 }
 </style>

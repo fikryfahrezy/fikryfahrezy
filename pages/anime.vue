@@ -53,7 +53,6 @@ useSeoMeta({
 <template>
   <div class="showcase-page section-wrap">
     <PageHeader
-      index="03"
       :title="`${t('anime.titleLead')} ${t('anime.titleTrail')}`"
       glyph="アニメ"
     >
@@ -76,7 +75,6 @@ useSeoMeta({
       :aria-label="t('anime.loading')"
       aria-live="polite"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">·· / ··</p>
       <div>
         <p class="meta-label">{{ t("anime.loading") }}</p>
         <h2>{{ t("anime.loadingTitle") }}</h2>
@@ -89,7 +87,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('anime.errorLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">ERR / MAL</p>
       <div>
         <p class="meta-label">{{ t("anime.errorLabel") }}</p>
         <h2>{{ t("anime.errorTitle") }}</h2>
@@ -103,7 +100,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('anime.emptyLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">00 / 00</p>
       <div>
         <p class="meta-label">{{ t("anime.emptyLabel") }}</p>
         <h2>{{ t("anime.emptyTitle") }}</h2>
@@ -114,16 +110,12 @@ useSeoMeta({
 
     <div v-else class="anime-groups">
       <section
-        v-for="(group, groupIndex) in animeGroups"
+        v-for="group in animeGroups"
         :key="group.key"
         class="anime-group"
         :aria-labelledby="`anime-group-${group.key}`"
       >
         <header v-reveal class="anime-group-heading">
-          <p class="anime-group-index" aria-hidden="true">
-            {{ String(groupIndex + 1).padStart(2, "0") }} /
-            {{ String(animeGroups.length).padStart(2, "0") }}
-          </p>
           <h2 :id="`anime-group-${group.key}`">{{ group.label }}</h2>
           <p class="anime-group-count">
             {{ t("anime.titleCount", group.entries.length) }}
@@ -210,13 +202,6 @@ useSeoMeta({
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.anime-group-index {
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 700;
 }
 
 .anime-card h3 {

@@ -6,7 +6,6 @@ const { t } = useI18n();
 <template>
   <section id="skills" class="section-wrap section-block">
     <SectionHeading
-      index="04"
       :title="t('sections.skills.label')"
       glyph="星図"
     />
@@ -21,7 +20,6 @@ const { t } = useI18n();
         :class="group.wide ? 'skill-group-wide' : ''"
       >
         <div class="skill-group-head">
-          <p class="skill-number">S/{{ (i + 1).toString().padStart(2, "0") }}</p>
           <p class="skill-count">{{ group.items.length }} ✦</p>
         </div>
         <h3>{{ group.group }}</h3>
@@ -67,7 +65,6 @@ const { t } = useI18n();
   color: var(--on-cobalt);
 }
 
-.skill-group:nth-child(4n + 1) .skill-number,
 .skill-group:nth-child(4n + 1) .skill-count {
   color: var(--panel-muted);
 }
@@ -78,10 +75,9 @@ const { t } = useI18n();
 
 .skill-group-head {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
 }
 
-.skill-number,
 .skill-count {
   color: var(--muted);
   font-family: var(--mono);

@@ -285,7 +285,7 @@ p {
 
 .showcase-placeholder {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto;
   gap: 32px;
   align-items: center;
   padding: clamp(28px, 4vw, 56px);
@@ -295,13 +295,6 @@ p {
 
 .showcase-placeholder[aria-live] {
   animation: breathe 1.6s ease-in-out infinite;
-}
-
-.showcase-placeholder-index {
-  color: var(--accent);
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 700;
 }
 
 .showcase-placeholder h2 {

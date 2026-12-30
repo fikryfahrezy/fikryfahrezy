@@ -19,7 +19,6 @@ useSeoMeta({
 <template>
   <div class="showcase-page section-wrap">
     <PageHeader
-      index="05"
       :title="t('shoutouts.title')"
       glyph="尊敬"
     />
@@ -29,7 +28,6 @@ useSeoMeta({
       class="showcase-placeholder"
       :aria-label="t('shoutouts.emptyLabel')"
     >
-      <p class="showcase-placeholder-index" aria-hidden="true">00 / 00</p>
       <div>
         <p class="meta-label">{{ t("shoutouts.emptyLabel") }}</p>
         <h2>{{ t("shoutouts.emptyTitle") }}</h2>
@@ -45,9 +43,6 @@ useSeoMeta({
         class="shoutout-entry"
       >
         <aside class="shoutout-aside" aria-hidden="true">
-          <span class="shoutout-number">
-            {{ String(personIndex + 1).padStart(2, "0") }}
-          </span>
           <span v-if="person.nativeName" class="shoutout-native">
             {{ person.nativeName }}
           </span>
@@ -121,17 +116,6 @@ useSeoMeta({
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 18px;
-}
-
-.shoutout-number {
-  color: transparent;
-  font-family: var(--display);
-  font-size: 40px;
-  font-weight: 800;
-  letter-spacing: -0.05em;
-  line-height: 1;
-  -webkit-text-stroke: 1px var(--line-strong);
 }
 
 .shoutout-native {
@@ -263,7 +247,6 @@ useSeoMeta({
 
   .shoutout-aside {
     flex-direction: row;
-    justify-content: space-between;
   }
 
   .shoutout-native {

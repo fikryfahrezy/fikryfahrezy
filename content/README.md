@@ -93,7 +93,7 @@ give the copies the same filename, and update the name, role, and URL. Write
 your note below the closing `---`. It is Markdown, so paragraphs, **bold**,
 [links](https://example.com), and lists all work. Lower `order` numbers appear
 first. Only `name` and `role` are required: `nativeName` (shown vertically
-beside the number), `url`, and `links` can be left out, for example for a
+beside the entry), `url`, and `links` can be left out, for example for a
 friend with no website.
 
 **Change what Google and Slack show.** Edit `seoTitle`, `seoDescription`, and
