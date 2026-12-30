@@ -7,7 +7,6 @@ const { t } = useI18n();
   <section id="education" class="education-section section-wrap section-block">
     <SectionHeading
       index="05"
-      :kicker="t('sections.education.eyebrow')"
       :title="t('sections.education.label')"
       glyph="基礎"
     />

@@ -54,11 +54,9 @@ useSeoMeta({
   <div class="showcase-page section-wrap">
     <PageHeader
       index="03"
-      :kicker="t('anime.eyebrow')"
       :title="`${t('anime.titleLead')} ${t('anime.titleTrail')}`"
       glyph="アニメ"
     >
-      <p>{{ t("anime.description") }}</p>
         <p>
           <a
             v-if="profileUrl"

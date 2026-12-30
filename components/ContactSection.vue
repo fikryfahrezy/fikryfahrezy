@@ -7,13 +7,11 @@ const { t } = useI18n();
   <section id="contact" class="contact-section section-wrap section-block">
     <SectionHeading
       index="06"
-      :kicker="t('sections.contact.eyebrow')"
       :title="t('contact.title')"
       glyph="交信"
     />
 
     <div v-reveal class="contact-panel">
-      <p class="contact-prompt">{{ t("contact.prompt") }}</p>
       <a class="contact-email" :href="`mailto:${profile?.email}`">
         <span>{{ profile?.email }}</span>
         <span class="contact-email-arrow" aria-hidden="true">↗</span>
@@ -38,13 +36,6 @@ const { t } = useI18n();
 .contact-panel {
   display: grid;
   gap: clamp(24px, 3vw, 40px);
-}
-
-.contact-prompt {
-  max-width: 40ch;
-  color: var(--muted);
-  font-size: clamp(17px, 1.6vw, 22px);
-  line-height: 1.5;
 }
 
 .contact-email {

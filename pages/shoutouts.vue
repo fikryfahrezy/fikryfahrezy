@@ -20,13 +20,9 @@ useSeoMeta({
   <div class="showcase-page section-wrap">
     <PageHeader
       index="05"
-      :kicker="t('shoutouts.eyebrow')"
       :title="t('shoutouts.title')"
       glyph="尊敬"
-    >
-      <p>{{ t("shoutouts.description") }}</p>
-      <p>{{ t("shoutouts.count", shoutouts.length) }}</p>
-    </PageHeader>
+    />
 
     <section
       v-if="shoutouts.length === 0"

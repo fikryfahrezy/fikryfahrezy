@@ -63,13 +63,9 @@ useSeoMeta({
   <div class="showcase-page section-wrap">
     <PageHeader
       index="02"
-      :kicker="t('projects.eyebrow')"
       :title="t('projects.title')"
       glyph="作品"
-    >
-      <p>{{ t("projects.description") }}</p>
-      <p>{{ t("projects.curatedSource") }}</p>
-    </PageHeader>
+    />
 
     <section
       v-if="featuredProducts.length"

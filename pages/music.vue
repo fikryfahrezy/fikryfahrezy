@@ -82,11 +82,9 @@ useSeoMeta({
   <div class="showcase-page section-wrap">
     <PageHeader
       index="04"
-      :kicker="t('music.eyebrow')"
       :title="`${t('music.titleLead')} ${t('music.titleTrail')}`"
       glyph="音楽"
     >
-      <p>{{ t("music.description") }}</p>
         <p>
           <a
             v-if="musicResponse.profileUrl"

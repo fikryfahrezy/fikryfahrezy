@@ -1,9 +1,8 @@
 <script setup lang="ts">
-// Shared heading: index, "+ KICKER" label, the title, and a large kanji that
-// sits behind it as a watermark.
+// Shared heading: index, the title, and a large kanji that sits
+// behind it as a watermark.
 defineProps<{
   index: string;
-  kicker: string;
   title: string;
   glyph: string;
   as?: "h1" | "h2";
@@ -13,9 +12,6 @@ defineProps<{
 <template>
   <header v-reveal class="section-heading">
     <p class="section-index" aria-hidden="true">{{ index }}</p>
-    <p class="section-kicker">
-      <span class="kicker-plus" aria-hidden="true">+</span> {{ kicker }}
-    </p>
     <component :is="as ?? 'h2'" class="section-title">{{ title }}</component>
     <span class="section-glyph" aria-hidden="true">{{ glyph }}</span>
   </header>
@@ -26,7 +22,6 @@ defineProps<{
   position: relative;
   display: grid;
   grid-template-columns: auto 1fr;
-  grid-template-rows: auto auto;
   column-gap: clamp(16px, 3vw, 40px);
   align-items: end;
   margin-bottom: clamp(36px, 5vw, 64px);
@@ -35,7 +30,6 @@ defineProps<{
 }
 
 .section-index {
-  grid-row: span 2;
   color: transparent;
   font-family: var(--display);
   font-size: clamp(64px, 9vw, 132px);
@@ -56,10 +50,10 @@ defineProps<{
 @media (max-width: 800px) {
   .section-heading {
     grid-template-columns: 1fr;
+    row-gap: 16px;
   }
 
   .section-index {
-    grid-row: auto;
     font-size: 56px;
   }
 }

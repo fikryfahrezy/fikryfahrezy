@@ -7,7 +7,6 @@ const { t } = useI18n();
   <section id="now" class="section-wrap section-block" tabindex="-1">
     <SectionHeading
       index="02"
-      :kicker="t('sections.now.eyebrow')"
       :title="t('sections.now.label')"
       glyph="最新"
     />

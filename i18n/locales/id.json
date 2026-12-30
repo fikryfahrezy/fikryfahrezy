@@ -23,11 +23,11 @@
   "sections": {
     "hero": { "label": "Intro" },
     "me": { "label": "Saya" },
-    "now": { "label": "Terbaru", "eyebrow": "Orbit terkini" },
-    "journey": { "label": "Perjalanan", "eyebrow": "Perjalanan sejauh ini" },
-    "skills": { "label": "Keahlian", "eyebrow": "Peta bintang · keahlian" },
-    "education": { "label": "Pendidikan", "eyebrow": "Landasan" },
-    "contact": { "label": "Kontak", "eyebrow": "Kirim sinyal" },
+    "now": { "label": "Terbaru" },
+    "journey": { "label": "Perjalanan" },
+    "skills": { "label": "Keahlian" },
+    "education": { "label": "Pendidikan" },
+    "contact": { "label": "Kontak" },
     "projects": { "label": "Proyek" },
     "anime": { "label": "Anime" },
     "music": { "label": "Musik" },
@@ -35,8 +35,7 @@
   },
   "contact": {
     "education": "Pendidikan",
-    "title": "Kontak",
-    "prompt": "Punya proyek, lowongan, atau sekadar ingin menyapa? Kirim sinyal."
+    "title": "Kontak"
   },
   "hero": {
     "startConversation": "Email",
@@ -58,11 +57,9 @@
   },
   "projects": {
     "seoTitle": "Proyek — Fikry Fahrezy",
-    "eyebrow": "Arsip pilihan",
     "source": "Dari GitHub",
     "title": "Proyek",
     "description": "Kumpulan karya unggulan, eksperimen, dan ide.",
-    "curatedSource": "Karya unggulan dan arsip sumber terbuka",
     "featuredTitle": "Proyek unggulan",
     "featuredCount": "{count} proyek unggulan",
     "technologies": "Teknologi",
@@ -86,7 +83,6 @@
   },
   "anime": {
     "seoTitle": "Arsip Anime — Fikry Fahrezy",
-    "eyebrow": "Daftar tontonan pribadi",
     "status": "Dalam proses",
     "titleLead": "Arsip",
     "titleTrail": "Anime",
@@ -114,7 +110,6 @@
   },
   "music": {
     "seoTitle": "Musik — Fikry Fahrezy",
-    "eyebrow": "Catatan dengar",
     "titleLead": "Riwayat",
     "titleTrail": "Musik",
     "description": "Rumah untuk musisi dan lagu yang pernah saya dengarkan.",
@@ -143,10 +138,8 @@
   },
   "shoutouts": {
     "seoTitle": "Apresiasi — Fikry Fahrezy",
-    "eyebrow": "Orang-orang yang saya kagumi",
     "title": "Apresiasi",
     "description": "Dinding kecil untuk orang-orang yang saya hormati, dari seniman dan kreator hingga teman.",
-    "count": "{count} orang | {count} orang",
     "website": "Situs web",
     "emptyLabel": "Belum ada apresiasi",
     "emptyTitle": "Dindingnya masih kosong."

@@ -7,7 +7,6 @@ const { t } = useI18n();
   <section id="skills" class="section-wrap section-block">
     <SectionHeading
       index="04"
-      :kicker="t('sections.skills.eyebrow')"
       :title="t('sections.skills.label')"
       glyph="星図"
     />

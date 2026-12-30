@@ -23,11 +23,11 @@
   "sections": {
     "hero": { "label": "Intro" },
     "me": { "label": "Me" },
-    "now": { "label": "Latest", "eyebrow": "Recent orbit" },
-    "journey": { "label": "Journey", "eyebrow": "The journey so far" },
-    "skills": { "label": "Skills", "eyebrow": "Star chart · skills" },
-    "education": { "label": "Education", "eyebrow": "Foundation" },
-    "contact": { "label": "Contact", "eyebrow": "Send a signal" },
+    "now": { "label": "Latest" },
+    "journey": { "label": "Journey" },
+    "skills": { "label": "Skills" },
+    "education": { "label": "Education" },
+    "contact": { "label": "Contact" },
     "projects": { "label": "Projects" },
     "anime": { "label": "Anime" },
     "music": { "label": "Music" },
@@ -35,8 +35,7 @@
   },
   "contact": {
     "education": "Education",
-    "title": "Contact",
-    "prompt": "Have a project, a role, or just want to say hi? Send a signal."
+    "title": "Contact"
   },
   "hero": {
     "startConversation": "Email",
@@ -58,11 +57,9 @@
   },
   "projects": {
     "seoTitle": "Projects — Fikry Fahrezy",
-    "eyebrow": "Selected archive",
     "source": "From GitHub",
     "title": "Projects",
     "description": "A collection of featured work, experiments, and ideas.",
-    "curatedSource": "Featured work and open-source archive",
     "featuredTitle": "Featured projects",
     "featuredCount": "{count} featured project | {count} featured projects",
     "technologies": "Technologies",
@@ -86,7 +83,6 @@
   },
   "anime": {
     "seoTitle": "Anime Archive — Fikry Fahrezy",
-    "eyebrow": "Personal watchlist",
     "status": "In progress",
     "titleLead": "Anime",
     "titleTrail": "Archive",
@@ -114,7 +110,6 @@
   },
   "music": {
     "seoTitle": "Music — Fikry Fahrezy",
-    "eyebrow": "Listening notes",
     "titleLead": "Music",
     "titleTrail": "History",
     "description": "A home for the artists and songs that I listened to.",
@@ -143,10 +138,8 @@
   },
   "shoutouts": {
     "seoTitle": "Shout-outs — Fikry Fahrezy",
-    "eyebrow": "People I look up to",
     "title": "Shout-outs",
     "description": "A small wall for the people I respect, from artists and creators to friends.",
-    "count": "{count} person | {count} people",
     "website": "Website",
     "emptyLabel": "No shout-outs yet",
     "emptyTitle": "The wall is still blank."

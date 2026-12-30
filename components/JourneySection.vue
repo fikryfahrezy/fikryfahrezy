@@ -15,7 +15,6 @@ const pastJourney = computed(() =>
   <section id="journey" class="section-wrap section-block">
     <SectionHeading
       index="03"
-      :kicker="t('sections.journey.eyebrow')"
       :title="t('sections.journey.label')"
       glyph="軌跡"
     />
