@@ -5,8 +5,6 @@
   },
   "navigation": {
     "home": "Beranda",
-    "backToStart": "Kembali ke awal",
-    "skipToMainContent": "Lewati ke konten utama",
     "profiles": "Profil",
     "email": "Email",
     "sections": "Bagian",
@@ -14,11 +12,6 @@
     "goToSection": "Ke bagian {section}",
     "changeLanguage": "Ganti bahasa ke {language}",
     "scrollHint": "gulir · seret · ← →"
-  },
-  "theme": {
-    "switchToLight": "Ganti ke mode terang",
-    "switchToDark": "Ganti ke mode gelap",
-    "switchToSystem": "Gunakan tema sistem"
   },
   "sections": {
     "hero": { "label": "Intro" },
@@ -34,26 +27,10 @@
     "shoutouts": { "label": "Kudos" }
   },
   "contact": {
-    "education": "Pendidikan",
-    "title": "Kontak"
+    "education": "Pendidikan"
   },
   "hero": {
-    "startConversation": "Email",
-    "downloadResume": "Unduh resume",
-    "quickFacts": "Fakta singkat",
-    "years": "Tahun membangun produk",
-    "remote": "Terbiasa bekerja jarak jauh",
-    "based": "Berbasis di Indonesia",
-    "localTime": "Waktu lokal",
-    "about": "Transmisi",
-    "starfall": "Panggil hujan meteor",
-    "starfallHint": "Klik segelnya ✦ buat permohonan"
-  },
-  "now": {
-    "currentPosition": "Posisi terbaru"
-  },
-  "skills": {
-    "technologies": "Teknologi"
+    "downloadResume": "Unduh resume"
   },
   "projects": {
     "seoTitle": "Proyek — Fikry Fahrezy",
@@ -61,20 +38,10 @@
     "title": "Proyek",
     "description": "Kumpulan karya unggulan, eksperimen, dan ide.",
     "featuredTitle": "Proyek unggulan",
-    "featuredCount": "{count} proyek unggulan",
-    "technologies": "Teknologi",
-    "openProject": "Buka proyek",
     "sourceCode": "Kode sumber",
     "archiveTitle": "Repositori",
-    "loading": "Memuat proyek",
-    "loadingTitle": "Menghubungi GitHub.",
-    "errorLabel": "GitHub tidak tersedia",
-    "errorTitle": "Sinyal terputus.",
     "errorCopy": "Proyek dari GitHub tidak dapat dimuat saat ini.",
-    "emptyLabel": "Proyek segera hadir",
-    "emptyTitle": "Karya lainnya sedang disiapkan.",
     "emptyCopy": "Proyek dan eksperimen baru akan segera dibagikan di sini.",
-    "repositoryCount": "{count} repositori",
     "uncategorized": "Tanpa Kategori",
     "liveSite": "Situs aktif",
     "placeholderLabel": "Proyek sedang dimuat",
@@ -88,18 +55,9 @@
     "titleTrail": "Anime",
     "description": "Arsip pribadi tentang anime yang telah saya tonton.",
     "source": "Disinkronkan dari MyAnimeList",
-    "loading": "Mengambil data MyAnimeList",
-    "loadingTitle": "Membuka arsip.",
-    "errorLabel": "MyAnimeList tidak tersedia",
-    "errorTitle": "Daftar sedang tidak tayang.",
     "errorCopy": "Daftar tontonan dari MyAnimeList tidak dapat dimuat saat ini.",
-    "emptyLabel": "Daftar tontonan kosong",
-    "emptyTitle": "Belum ada yang mengantre.",
     "emptyCopy": "Anime yang ditambahkan di MyAnimeList akan otomatis muncul di sini.",
-    "titleCount": "{count} judul",
-    "anime": "Anime",
     "episodes": "EP",
-    "notRated": "Belum dinilai",
     "statuses": {
       "watching": "Sedang ditonton",
       "completed": "Selesai",
@@ -114,24 +72,13 @@
     "titleTrail": "Musik",
     "description": "Rumah untuk musisi dan lagu yang pernah saya dengarkan.",
     "source": "Langsung dari ListenBrainz",
-    "loading": "Mengambil data ListenBrainz",
-    "loadingTitle": "Menyetel sinyal.",
-    "errorLabel": "ListenBrainz tidak tersedia",
-    "errorTitle": "Musiknya terdiam.",
     "errorCopy": "Aktivitas mendengarkan dari ListenBrainz tidak dapat dimuat saat ini.",
-    "emptyLabel": "Riwayat dengar kosong",
-    "emptyTitle": "Belum ada lagu yang didengarkan.",
     "emptyCopy": "Musik baru yang direkam ListenBrainz akan muncul di sini secara otomatis.",
-    "listeningStats": "Statistik mendengarkan",
     "totalListens": "Total didengarkan",
     "uniqueArtists": "Musisi dijelajahi",
     "uniqueTracks": "Lagu ditemukan",
     "nowPlaying": "Sedang diputar",
-    "lastPlayed": "Terakhir diputar",
-    "latestSignal": "Sinyal terbaru",
     "recentTracks": "Lagu terbaru",
-    "recentCount": "{count} kali dengar",
-    "overall": "Sepanjang waktu",
     "topTracks": "Lagu teratas",
     "topArtists": "Musisi teratas",
     "playCount": "{count} kali diputar"
@@ -141,7 +88,6 @@
     "title": "Apresiasi",
     "description": "Dinding kecil untuk orang-orang yang saya hormati, dari seniman dan kreator hingga teman.",
     "website": "Situs web",
-    "emptyLabel": "Belum ada apresiasi",
     "emptyTitle": "Dindingnya masih kosong."
   },
   "resume": {
@@ -152,8 +98,5 @@
     "frameworksTools": "Framework dan Perkakas",
     "education": "Pendidikan",
     "at": "di"
-  },
-  "footer": {
-    "built": "Dirancang dan dibangun di Indonesia"
   }
 }

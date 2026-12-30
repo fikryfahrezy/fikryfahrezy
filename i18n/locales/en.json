@@ -5,8 +5,6 @@
   },
   "navigation": {
     "home": "Home",
-    "backToStart": "Back to start",
-    "skipToMainContent": "Skip to main content",
     "profiles": "Profiles",
     "email": "Email",
     "sections": "Sections",
@@ -14,11 +12,6 @@
     "goToSection": "Go to {section}",
     "changeLanguage": "Switch language to {language}",
     "scrollHint": "scroll · drag · ← →"
-  },
-  "theme": {
-    "switchToLight": "Switch to light mode",
-    "switchToDark": "Switch to dark mode",
-    "switchToSystem": "Use system theme"
   },
   "sections": {
     "hero": { "label": "Intro" },
@@ -34,26 +27,10 @@
     "shoutouts": { "label": "Kudos" }
   },
   "contact": {
-    "education": "Education",
-    "title": "Contact"
+    "education": "Education"
   },
   "hero": {
-    "startConversation": "Email",
-    "downloadResume": "Download resume",
-    "quickFacts": "Quick facts",
-    "years": "Years building products",
-    "remote": "Remote by default",
-    "based": "Based in Indonesia",
-    "localTime": "Local time",
-    "about": "Transmission",
-    "starfall": "Call a meteor shower",
-    "starfallHint": "Click the seal ✦ make a wish"
-  },
-  "now": {
-    "currentPosition": "Latest position"
-  },
-  "skills": {
-    "technologies": "Technologies"
+    "downloadResume": "Download resume"
   },
   "projects": {
     "seoTitle": "Projects — Fikry Fahrezy",
@@ -61,20 +38,10 @@
     "title": "Projects",
     "description": "A collection of featured work, experiments, and ideas.",
     "featuredTitle": "Featured projects",
-    "featuredCount": "{count} featured project | {count} featured projects",
-    "technologies": "Technologies",
-    "openProject": "Open project",
     "sourceCode": "Source code",
     "archiveTitle": "Repositories",
-    "loading": "Loading projects",
-    "loadingTitle": "Calling GitHub.",
-    "errorLabel": "GitHub unavailable",
-    "errorTitle": "Signal lost.",
     "errorCopy": "The projects could not be loaded from GitHub right now.",
-    "emptyLabel": "Projects coming soon",
-    "emptyTitle": "More work is on the way.",
     "emptyCopy": "New projects and experiments will be shared here soon.",
-    "repositoryCount": "{count} repository | {count} repositories",
     "uncategorized": "Uncategorized",
     "liveSite": "Live site",
     "placeholderLabel": "Projects loading",
@@ -88,18 +55,9 @@
     "titleTrail": "Archive",
     "description": "A personal archive of the anime I've watched.",
     "source": "Synced from MyAnimeList",
-    "loading": "Fetching MyAnimeList",
-    "loadingTitle": "Opening the archive.",
-    "errorLabel": "MyAnimeList unavailable",
-    "errorTitle": "The list is off air.",
     "errorCopy": "The watchlist could not be loaded from MyAnimeList right now.",
-    "emptyLabel": "Watchlist empty",
-    "emptyTitle": "Nothing queued yet.",
     "emptyCopy": "Anime added on MyAnimeList will appear here automatically.",
-    "titleCount": "{count} title | {count} titles",
-    "anime": "Anime",
     "episodes": "EP",
-    "notRated": "Not rated",
     "statuses": {
       "watching": "Watching",
       "completed": "Completed",
@@ -114,24 +72,13 @@
     "titleTrail": "History",
     "description": "A home for the artists and songs that I listened to.",
     "source": "Live from ListenBrainz",
-    "loading": "Fetching ListenBrainz",
-    "loadingTitle": "Tuning the signal.",
-    "errorLabel": "ListenBrainz unavailable",
-    "errorTitle": "The music went quiet.",
     "errorCopy": "Listening activity could not be loaded from ListenBrainz right now.",
-    "emptyLabel": "Listening history empty",
-    "emptyTitle": "No listens yet.",
     "emptyCopy": "New listens recorded by ListenBrainz will appear here automatically.",
-    "listeningStats": "Listening statistics",
     "totalListens": "Total listens",
     "uniqueArtists": "Artists explored",
     "uniqueTracks": "Tracks discovered",
     "nowPlaying": "Playing now",
-    "lastPlayed": "Last played",
-    "latestSignal": "Latest signal",
     "recentTracks": "Recent tracks",
-    "recentCount": "{count} listen | {count} listens",
-    "overall": "All time",
     "topTracks": "Top tracks",
     "topArtists": "Top artists",
     "playCount": "{count} play | {count} plays"
@@ -141,7 +88,6 @@
     "title": "Shout-outs",
     "description": "A small wall for the people I respect, from artists and creators to friends.",
     "website": "Website",
-    "emptyLabel": "No shout-outs yet",
     "emptyTitle": "The wall is still blank."
   },
   "resume": {
@@ -152,8 +98,5 @@
     "frameworksTools": "Frameworks and Tools",
     "education": "Education",
     "at": "at"
-  },
-  "footer": {
-    "built": "Designed and built in Indonesia"
   }
 }

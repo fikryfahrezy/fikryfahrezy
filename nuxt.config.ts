@@ -70,12 +70,10 @@ export default defineNuxtConfig({
   },
   modules: [
     "@nuxt/content",
-    "@nuxt/fonts",
     "@nuxt/image",
     "@nuxtjs/i18n",
     "@nuxt/scripts",
     "@nuxt/test-utils",
-    "@unocss/nuxt",
   ],
   i18n: {
     // Keep English at the canonical root URL while making translated pages
@@ -97,11 +95,8 @@ export default defineNuxtConfig({
         name: "Bahasa Indonesia",
       },
     ],
-    detectBrowserLanguage: {
-      useCookie: true,
-      cookieKey: "portfolio_locale",
-      redirectOn: "root",
-    },
+    // Landing pages are static HTML, so the URL alone decides the language.
+    detectBrowserLanguage: false,
   },
   content: {
     // Content needs SQLite to index content/ at build time. Left to its own
@@ -111,37 +106,8 @@ export default defineNuxtConfig({
     // Either way, no native module and nothing extra in package.json.
     experimental: { sqliteConnector: "native" },
   },
-  css: ["@unocss/reset/tailwind.css", "~/assets/css/main.css"],
-  fonts: {
-    // The stylesheet reaches these through CSS variables, which @nuxt/fonts
-    // cannot trace, so register every family globally.
-    families: [
-      {
-        name: "Bricolage Grotesque",
-        provider: "google",
-        weights: [400, 600, 800],
-        global: true,
-      },
-      {
-        name: "Inter",
-        provider: "google",
-        weights: [400, 500, 600],
-        global: true,
-      },
-      {
-        name: "JetBrains Mono",
-        provider: "google",
-        weights: [500, 700],
-        global: true,
-      },
-      // Only the handful of decorative kanji/kana glyphs are ever requested;
-      // the unicode-range slices keep the download tiny.
-      {
-        name: "Zen Kaku Gothic New",
-        provider: "google",
-        weights: [700],
-        global: true,
-      },
-    ],
-  },
+  css: ["~/assets/css/main.css"],
+  // Ship plain HTML and CSS: production pages carry no Nuxt/Vue client bundle.
+  // Anything interactive added later needs this turned off.
+  features: { noScripts: true },
 });
