@@ -35,7 +35,9 @@ RUN apt-get update && \
     rm -rf /var/lib/apt/lists/*
 
 COPY --from=install /temp/prod/node_modules node_modules
-COPY --from=prerelease /usr/src/app/.output .output
+# Nuxt Content creates its SQLite file inside .output/server at runtime, so the
+# non-root user below must own it.
+COPY --from=prerelease --chown=bun:bun /usr/src/app/.output .output
 COPY --from=prerelease /usr/src/app/package.json .
 
 # run the app
