@@ -28,10 +28,22 @@ export function useNow() {
       const localized = await queryCollection("now")
         .where("locale", "=", locale.value)
         .first();
-      return (
+      const entry =
         localized ??
-        queryCollection("now").where("locale", "=", Locale.English).first()
-      );
+        (await queryCollection("now")
+          .where("locale", "=", Locale.English)
+          .first());
+      if (!entry) return entry;
+
+      // `{current}` in the period always means the current month and year.
+      const current = new Intl.DateTimeFormat(entry.locale, {
+        month: "short",
+        year: "numeric",
+      }).format(new Date());
+      return {
+        ...entry,
+        period: entry.period.replaceAll("{current}", current),
+      };
     },
   );
 }

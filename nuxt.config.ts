@@ -56,17 +56,14 @@ export default defineNuxtConfig({
       throw new Error(
         `\n${invalidContent.length} content file(s) failed validation:\n\n` +
           `${invalidContent.join("\n\n")}\n\n` +
-          "Check the field names against content/README.md.\n",
+          "Check the field names against content.schema.ts.\n",
       );
     },
   },
   nitro: {
     preset: "bun",
-    // Dynamic showcase routes use runtime SSR so their external data stays
-    // fresh. Only the content-backed landing pages are generated at build time.
-    prerender: {
-      routes: ["/", "/id"],
-    },
+    // Nothing is prerendered: showcase routes need fresh external data, and the
+    // landing pages show the current month (`{current}` in content/*/now.md).
   },
   modules: [
     "@nuxt/content",
@@ -95,7 +92,7 @@ export default defineNuxtConfig({
         name: "Bahasa Indonesia",
       },
     ],
-    // Landing pages are static HTML, so the URL alone decides the language.
+    // The URL alone decides the language.
     detectBrowserLanguage: false,
   },
   content: {

@@ -2,7 +2,7 @@ import { defineCollection, defineContentConfig } from "@nuxt/content";
 import { contentSchemas } from "./content.schema";
 
 // Field shapes live in content.schema.ts, shared with the build-time validation
-// hook in nuxt.config.ts. See content/README.md for the editing guide.
+// hook in nuxt.config.ts.
 
 export default defineContentConfig({
   collections: {

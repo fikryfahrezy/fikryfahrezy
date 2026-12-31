@@ -2,7 +2,7 @@
 locale: "en"
 company: "Taiwan Mobile"
 role: "Software Developer · Contract"
-period: "Mar 2026 — Dec 2026"
+period: "Mar 2026 — {current}"
 location: "Taiwan · Remote"
 tags:
   - "React"

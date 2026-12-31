@@ -2,7 +2,7 @@
 locale: "id"
 company: "Taiwan Mobile"
 role: "Pengembang Perangkat Lunak · Kontrak"
-period: "Mar 2026 — Des 2026"
+period: "Mar 2026 — {current}"
 location: "Taiwan · Jarak jauh"
 tags:
   - "React"
